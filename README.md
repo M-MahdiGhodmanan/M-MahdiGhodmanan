@@ -10,7 +10,7 @@ Computer Engineering student at the University of Isfahan
 <img src="https://img.shields.io/badge/PyTorch-0b1220?style=for-the-badge&logo=pytorch&logoColor=2dd4bf" alt="PyTorch" />
 <img src="https://img.shields.io/badge/AI_Engineering-0b1220?style=for-the-badge&logo=openai&logoColor=2dd4bf" alt="AI Engineering" />
 
-**[🌐 m-mahdighodmanan.github.io](https://m-mahdighodmanan.github.io/)** · English / فارسی
+**[🌐 m-mahdighodmanan.github.io](https://m-mahdighodmanan.github.io/)** · English / فارسی · **[LinkedIn](https://www.linkedin.com/in/mahdighodmanan/)**
 
 </div>
 
